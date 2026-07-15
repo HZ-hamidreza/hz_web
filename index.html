@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<!-- saved from url=(0060)file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#services -->
-<html lang="fa" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>حمیدرضا لطفی | طراح و توسعه‌دهنده فرانت‌اند</title>
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="./index (3)_files/css2" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Bebas+Neue&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#070404;
@@ -110,8 +110,8 @@
   .menu-toggle{display:none;font-size:1.4rem;}
 
   /* ---------- HERO ---------- */
-  .hero{padding-block:90px 50px;min-height:88vh;display:flex;align-items:center;}
-  .hero .wrap{width:100%;}
+  .hero{padding-block:90px 0;min-height:88vh;display:flex;flex-direction:column;justify-content:center;}
+  .hero .wrap{width:100%;padding-block:40px;}
   .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--red-2);font-weight:700;
     font-size:0.88rem;letter-spacing:0.05em;margin-bottom:20px;font-family:var(--mono);}
   .eyebrow::before{content:"";width:26px;height:2px;background:var(--red);}
@@ -241,7 +241,13 @@
   }
   @media (max-width:720px){
     .glow{display:none;}
-    .hero{min-height:auto;padding-block:56px 40px;}
+    .hero{min-height:auto;padding-block:36px 0;}
+    .hero .wrap{padding-block:16px 30px;}
+    .hero h1{font-size:clamp(1.9rem,9vw,2.6rem);line-height:1.28;}
+    .hero p.lead{font-size:0.96rem;}
+    .eyebrow{font-size:0.78rem;}
+    .hero-ctas{margin-bottom:36px;}
+    .hero-ctas .btn{flex:1 1 auto;justify-content:center;}
     .nav-links{position:fixed;inset-inline:0;top:76px;background:var(--bg);
       border-bottom:1px solid var(--border);flex-direction:column;padding:24px 26px;gap:20px;
       transform:translateY(-140%);transition:transform .3s ease;}
@@ -261,27 +267,27 @@
 </head>
 <body class="lang-fa">
 
-<div class="backdrop" id="backdrop"><div class="ember" style="width: 3.0735px; height: 3.0735px; left: 26.3173%; --drift: 26.544862186274614px; animation-duration: 9.29043s; animation-delay: 6.85305s;"></div><div class="ember" style="width: 5.06264px; height: 5.06264px; left: 87.0497%; --drift: -22.1888280625937px; animation-duration: 9.50898s; animation-delay: 3.18273s;"></div><div class="ember" style="width: 3.11207px; height: 3.11207px; left: 68.9783%; --drift: 2.850104671163841px; animation-duration: 6.87874s; animation-delay: 0.783533s;"></div><div class="ember" style="width: 3.55636px; height: 3.55636px; left: 49.7228%; --drift: 24.56398694167462px; animation-duration: 12.7268s; animation-delay: 2.04373s;"></div><div class="ember" style="width: 2.198px; height: 2.198px; left: 35.513%; --drift: 22.927138045323062px; animation-duration: 6.0224s; animation-delay: 8.49701s;"></div><div class="ember" style="width: 3.75481px; height: 3.75481px; left: 14.2498%; --drift: -8.462466915059064px; animation-duration: 13.3191s; animation-delay: 1.86116s;"></div><div class="ember" style="width: 2.37307px; height: 2.37307px; left: 10.8387%; --drift: -13.575247413203876px; animation-duration: 6.91256s; animation-delay: 0.684669s;"></div><div class="ember" style="width: 5.65116px; height: 5.65116px; left: 68.9235%; --drift: -0.12732214031472466px; animation-duration: 13.4089s; animation-delay: 5.10632s;"></div><div class="ember" style="width: 3.45427px; height: 3.45427px; left: 65.7556%; --drift: 9.287577407313222px; animation-duration: 7.78084s; animation-delay: 1.32302s;"></div><div class="ember" style="width: 4.51357px; height: 4.51357px; left: 72.7614%; --drift: 22.4061157442302px; animation-duration: 10.5399s; animation-delay: 7.87728s;"></div><div class="ember" style="width: 4.73919px; height: 4.73919px; left: 86.6327%; --drift: 24.482574833885728px; animation-duration: 7.64197s; animation-delay: 3.48822s;"></div><div class="ember" style="width: 5.8361px; height: 5.8361px; left: 79.4285%; --drift: -0.14681820279449553px; animation-duration: 9.04294s; animation-delay: 3.04347s;"></div><div class="ember" style="width: 5.20459px; height: 5.20459px; left: 73.7139%; --drift: 2.3763803531612737px; animation-duration: 6.12621s; animation-delay: 4.2263s;"></div><div class="ember" style="width: 5.26709px; height: 5.26709px; left: 39.4641%; --drift: -21.460254714830903px; animation-duration: 11.6697s; animation-delay: 1.19343s;"></div><div class="ember" style="width: 2.60338px; height: 2.60338px; left: 10.4834%; --drift: 5.875650305544156px; animation-duration: 7.76161s; animation-delay: 1.08139s;"></div><div class="ember" style="width: 4.43529px; height: 4.43529px; left: 60.7505%; --drift: -7.322330632530321px; animation-duration: 11.2823s; animation-delay: 5.07505s;"></div><div class="ember" style="width: 4.09406px; height: 4.09406px; left: 63.6781%; --drift: -5.902513866196664px; animation-duration: 10.507s; animation-delay: 9.11242s;"></div><div class="ember" style="width: 3.60692px; height: 3.60692px; left: 56.2898%; --drift: -23.04903205698095px; animation-duration: 8.9736s; animation-delay: 4.95073s;"></div><div class="ember" style="width: 3.42617px; height: 3.42617px; left: 21.9922%; --drift: -26.986172433676295px; animation-duration: 12.8282s; animation-delay: 8.84233s;"></div><div class="ember" style="width: 2.33703px; height: 2.33703px; left: 74.6418%; --drift: -16.162293031656404px; animation-duration: 9.76002s; animation-delay: 5.81211s;"></div><div class="ember" style="width: 2.2379px; height: 2.2379px; left: 47.2844%; --drift: -23.259393825995957px; animation-duration: 6.44901s; animation-delay: 9.91734s;"></div><div class="ember" style="width: 3.34747px; height: 3.34747px; left: 23.11%; --drift: 19.7426102819025px; animation-duration: 8.34698s; animation-delay: 3.79644s;"></div></div>
-<div class="glow" id="glow" style="opacity: 0; left: 1286px; top: 770px;"></div>
-<div class="progress"><div class="progress-bar" id="progressBar" style="width: 0%;"></div></div>
+<div class="backdrop" id="backdrop"></div>
+<div class="glow" id="glow"></div>
+<div class="progress"><div class="progress-bar" id="progressBar"></div></div>
 
 <nav class="spy" id="spy">
-  <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#home" data-label="Home" class="active"></a>
-  <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#about" data-label="About" class=""></a>
-  <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#services" data-label="Services"></a>
-  <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#process" data-label="Process"></a>
-  <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#contact" data-label="Contact"></a>
+  <a href="#home" data-label="Home" class="active"></a>
+  <a href="#about" data-label="About"></a>
+  <a href="#services" data-label="Services"></a>
+  <a href="#process" data-label="Process"></a>
+  <a href="#contact" data-label="Contact"></a>
 </nav>
 
 <nav class="nav">
   <div class="wrap">
-    <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#home" class="logo">H<span>Z</span></a>
+    <a href="#home" class="logo">HAMID<span>REZA</span></a>
     <ul class="nav-links" id="navLinks">
-      <li><a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#home" class="nav-link active" data-fa="خانه" data-en="Home">خانه</a></li>
-      <li><a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#about" class="nav-link" data-fa="درباره من" data-en="About">درباره من</a></li>
-      <li><a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#services" class="nav-link" data-fa="خدمات" data-en="Services">خدمات</a></li>
-      <li><a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#process" class="nav-link" data-fa="فرآیند کار" data-en="Process">فرآیند کار</a></li>
-      <li><a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#contact" class="nav-link" data-fa="تماس" data-en="Contact">تماس</a></li>
+      <li><a href="#home" class="nav-link active" data-fa="خانه" data-en="Home">خانه</a></li>
+      <li><a href="#about" class="nav-link" data-fa="درباره من" data-en="About">درباره من</a></li>
+      <li><a href="#services" class="nav-link" data-fa="خدمات" data-en="Services">خدمات</a></li>
+      <li><a href="#process" class="nav-link" data-fa="فرآیند کار" data-en="Process">فرآیند کار</a></li>
+      <li><a href="#contact" class="nav-link" data-fa="تماس" data-en="Contact">تماس</a></li>
     </ul>
     <div class="nav-right">
       <button class="lang-toggle" id="langToggle">EN</button>
@@ -293,15 +299,18 @@
 
 <header class="hero" id="home">
   <div class="wrap">
-    <div class="eyebrow">&gt; <span data-fa="سلام، من حمیدرضا هستم" data-en="hi, I&#39;m Hamidreza">سلام، من حمیدرضا هستم</span></div>
+    <div class="eyebrow">&gt; <span data-fa="سلام، من حمیدرضا هستم" data-en="hi, I'm Hamidreza">سلام، من حمیدرضا هستم</span></div>
     <h1>
-      <span class="glitch" data-text="یک سایت ساده کافی نیست؛" data-fa="یک سایت ساده کافی نیست؛" data-en="A website isn&#39;t enough;">یک سایت ساده کافی نیست؛</span><br>
+      <span class="glitch" data-text="یک سایت ساده کافی نیست؛" data-fa="یک سایت ساده کافی نیست؛" data-en="A website isn't enough;">یک سایت ساده کافی نیست؛</span><br>
       <span class="accent" data-fa="من تجربه می‌سازم." data-en="I build the experience.">من تجربه می‌سازم.</span>
     </h1>
-    <p class="lead" data-fa="طراح رابط کاربری و توسعه‌دهنده فرانت‌اند؛ کدنویسی می‌کنم تا کسب‌وکار شما سریع‌تر بارگذاری شود، بهتر دیده شود و مشتری بیشتری جذب کند." data-en="UI designer and front-end developer — I write code so your business loads faster, looks sharper, and converts more visitors into customers.">طراح رابط کاربری و توسعه‌دهنده فرانت‌اند؛ کدنویسی می‌کنم تا کسب‌وکار شما سریع‌تر بارگذاری شود، بهتر دیده شود و مشتری بیشتری جذب کند.</p>
+    <p class="lead" data-fa="طراح رابط کاربری و توسعه‌دهنده فرانت‌اند؛ کدنویسی می‌کنم تا کسب‌وکار شما سریع‌تر بارگذاری شود، بهتر دیده شود و مشتری بیشتری جذب کند."
+       data-en="UI designer and front-end developer — I write code so your business loads faster, looks sharper, and converts more visitors into customers.">
+      طراح رابط کاربری و توسعه‌دهنده فرانت‌اند؛ کدنویسی می‌کنم تا کسب‌وکار شما سریع‌تر بارگذاری شود، بهتر دیده شود و مشتری بیشتری جذب کند.
+    </p>
     <div class="hero-ctas">
-      <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#contact" class="btn btn-primary" data-fa="شروع پروژه ←" data-en="Start a project ←">شروع پروژه ←</a>
-      <a href="file:///C:/Users/HAMIDHZ/Downloads/index%20(3).html#services" class="btn btn-outline" data-fa="خدمات من" data-en="My services">خدمات من</a>
+      <a href="#contact" class="btn btn-primary" data-fa="شروع پروژه ←" data-en="Start a project ←">شروع پروژه ←</a>
+      <a href="#services" class="btn btn-outline" data-fa="خدمات من" data-en="My services">خدمات من</a>
     </div>
   </div>
   <div class="ticker">
@@ -312,14 +321,20 @@
   </div>
 </header>
 
-<section class="about reveal in" id="about">
+<section class="about reveal" id="about">
   <div class="wrap">
     <div class="avatar-card"><span class="monogram"><h2>HZ</h2></span></div>
     <div class="about-text">
       <div class="sec-eyebrow" data-fa="درباره من" data-en="about me">درباره من</div>
-      <h2 class="sec-title" data-fa="طراحی که فقط زیبا نیست، نتیجه هم می‌دهد." data-en="Design that isn&#39;t just beautiful — it performs.">طراحی که فقط زیبا نیست، نتیجه هم می‌دهد.</h2>
-      <p data-fa="من &lt;strong&gt;حمیدرضا لطفی&lt;/strong&gt; هستم، طراح وب و توسعه‌دهنده فرانت‌اند. بیش از ۳ سال است سایت‌هایی می‌سازم که هم چشم‌نواز باشند و هم روی گوشی و دسکتاپ سریع اجرا شوند." data-en="I&#39;m &lt;strong&gt;Hamidreza Lotfi&lt;/strong&gt;, a web designer and front-end developer. For over 3 years I&#39;ve been building sites that look great and run fast, on any device.">من <strong>حمیدرضا لطفی</strong> هستم، طراح وب و توسعه‌دهنده فرانت‌اند. بیش از ۳ سال است سایت‌هایی می‌سازم که هم چشم‌نواز باشند و هم روی گوشی و دسکتاپ سریع اجرا شوند.</p>
-      <p data-fa="کنار پروژه‌های شخصی، همراه تیم &lt;strong&gt;MKHZ Studio&lt;/strong&gt; روی پروژه‌های بزرگ‌تر هم کار می‌کنم. اگر دنبال سایتی هستید که مشتری را جذب کند، جای درستی اومدید." data-en="Alongside solo projects, I also work with the &lt;strong&gt;MKHZ Studio&lt;/strong&gt; team on bigger builds. If you&#39;re looking for a site that converts, you&#39;re in the right place.">کنار پروژه‌های شخصی، همراه تیم <strong>MKHZ Studio</strong> روی پروژه‌های بزرگ‌تر هم کار می‌کنم. اگر دنبال سایتی هستید که مشتری را جذب کند، جای درستی اومدید.</p>
+      <h2 class="sec-title" data-fa="طراحی که فقط زیبا نیست، نتیجه هم می‌دهد." data-en="Design that isn't just beautiful — it performs.">طراحی که فقط زیبا نیست، نتیجه هم می‌دهد.</h2>
+      <p data-fa="من <strong>حمیدرضا لطفی</strong> هستم، طراح وب و توسعه‌دهنده فرانت‌اند. بیش از ۳ سال است سایت‌هایی می‌سازم که هم چشم‌نواز باشند و هم روی گوشی و دسکتاپ سریع اجرا شوند."
+         data-en="I'm <strong>Hamidreza Lotfi</strong>, a web designer and front-end developer. For over 3 years I've been building sites that look great and run fast, on any device.">
+        من <strong>حمیدرضا لطفی</strong> هستم، طراح وب و توسعه‌دهنده فرانت‌اند. بیش از ۳ سال است سایت‌هایی می‌سازم که هم چشم‌نواز باشند و هم روی گوشی و دسکتاپ سریع اجرا شوند.
+      </p>
+      <p data-fa="کنار پروژه‌های شخصی، همراه تیم <strong>MKHZ Studio</strong> روی پروژه‌های بزرگ‌تر هم کار می‌کنم. اگر دنبال سایتی هستید که مشتری را جذب کند، جای درستی اومدید."
+         data-en="Alongside solo projects, I also work with the <strong>MKHZ Studio</strong> team on bigger builds. If you're looking for a site that converts, you're in the right place.">
+        کنار پروژه‌های شخصی، همراه تیم <strong>MKHZ Studio</strong> روی پروژه‌های بزرگ‌تر هم کار می‌کنم. اگر دنبال سایتی هستید که مشتری را جذب کند، جای درستی اومدید.
+      </p>
       <div class="skills-grid">
         <div class="skill-card"><div class="skill-icon">🔥</div><span>HTML5</span></div>
         <div class="skill-card"><div class="skill-icon">🎨</div><span>CSS3</span></div>
@@ -336,24 +351,27 @@
   <div class="wrap">
     <div class="sec-eyebrow" data-fa="خدمات من" data-en="my services">خدمات من</div>
     <h2 class="sec-title" data-fa="چطور می‌تونم کمکتون کنم" data-en="How I can help">چطور می‌تونم کمکتون کنم</h2>
-    <p class="sec-desc" data-fa="از یک لندینگ ساده تا یک پنل مدیریتی کامل، هرچی نیاز دارید طراحی و پیاده‌سازی می‌کنم." data-en="From a simple landing page to a full admin panel, I design and build exactly what you need.">از یک لندینگ ساده تا یک پنل مدیریتی کامل، هرچی نیاز دارید طراحی و پیاده‌سازی می‌کنم.</p>
+    <p class="sec-desc" data-fa="از یک لندینگ ساده تا یک پنل مدیریتی کامل، هرچی نیاز دارید طراحی و پیاده‌سازی می‌کنم."
+       data-en="From a simple landing page to a full admin panel, I design and build exactly what you need.">
+      از یک لندینگ ساده تا یک پنل مدیریتی کامل، هرچی نیاز دارید طراحی و پیاده‌سازی می‌کنم.
+    </p>
     <div class="serv-grid stagger" id="tiltGrid">
-      <div class="serv-card" data-tilt="">
+      <div class="serv-card" data-tilt>
         <div class="serv-icon">💼</div>
         <h4 data-fa="طراحی سایت شرکتی" data-en="Corporate Websites">طراحی سایت شرکتی</h4>
         <p data-fa="سایت‌های حرفه‌ای و مدرن برای معرفی کسب‌وکار شما." data-en="Modern, professional sites that represent your business well.">سایت‌های حرفه‌ای و مدرن برای معرفی کسب‌وکار شما.</p>
       </div>
-      <div class="serv-card" data-tilt="">
+      <div class="serv-card" data-tilt>
         <div class="serv-icon">🛒</div>
         <h4 data-fa="طراحی فروشگاهی" data-en="E-commerce">طراحی فروشگاهی</h4>
         <p data-fa="فروشگاه آنلاین با تجربه کاربری روان و فروش بیشتر." data-en="Online stores with a smooth UX built to sell.">فروشگاه آنلاین با تجربه کاربری روان و فروش بیشتر.</p>
       </div>
-      <div class="serv-card" data-tilt="">
+      <div class="serv-card" data-tilt>
         <div class="serv-icon">🚀</div>
         <h4 data-fa="لندینگ پیج" data-en="Landing Pages">لندینگ پیج</h4>
         <p data-fa="صفحات فرود خلاقانه برای جذب مشتری و افزایش تبدیل." data-en="Creative landing pages built to convert visitors.">صفحات فرود خلاقانه برای جذب مشتری و افزایش تبدیل.</p>
       </div>
-      <div class="serv-card" data-tilt="">
+      <div class="serv-card" data-tilt>
         <div class="serv-icon">⚡</div>
         <h4 data-fa="پنل اختصاصی" data-en="Custom Panels">پنل اختصاصی</h4>
         <p data-fa="پنل‌های مدیریتی اختصاصی متناسب با نیاز کسب‌وکار شما." data-en="Custom admin panels tailored to your workflow.">پنل‌های مدیریتی اختصاصی متناسب با نیاز کسب‌وکار شما.</p>
@@ -367,11 +385,11 @@
     <div class="sec-eyebrow" data-fa="روند همکاری" data-en="how I work">روند همکاری</div>
     <h2 class="sec-title" data-fa="از ایده تا تحویل، در ۵ مرحله" data-en="From idea to delivery, in 5 steps">از ایده تا تحویل، در ۵ مرحله</h2>
     <div class="steps">
-      <div class="step"><div class="step-num">01</div><h4 data-fa="تماس" data-en="Contact">تماس</h4><p data-fa="با هم صحبت می‌کنیم و نیازتان را می‌گویید." data-en="We talk and you share what you need.">با هم صحبت می‌کنیم و نیازتان را می‌گویید.</p></div>
-      <div class="step"><div class="step-num">02</div><h4 data-fa="بررسی نیاز" data-en="Discovery">بررسی نیاز</h4><p data-fa="نیاز شما را بررسی و بهترین راهکار را پیشنهاد می‌دهم." data-en="I review your needs and suggest the best approach.">نیاز شما را بررسی و بهترین راهکار را پیشنهاد می‌دهم.</p></div>
-      <div class="step"><div class="step-num">03</div><h4 data-fa="طراحی UI" data-en="UI Design">طراحی UI</h4><p data-fa="رابط کاربری مدرن و کاربرپسند طراحی می‌کنم." data-en="I design a modern, user-friendly interface.">رابط کاربری مدرن و کاربرپسند طراحی می‌کنم.</p></div>
-      <div class="step"><div class="step-num">04</div><h4 data-fa="برنامه‌نویسی" data-en="Development">برنامه‌نویسی</h4><p data-fa="سایت شما را با جدیدترین تکنولوژی‌ها می‌سازم." data-en="I build your site with the latest technologies.">سایت شما را با جدیدترین تکنولوژی‌ها می‌سازم.</p></div>
-      <div class="step"><div class="step-num">05</div><h4 data-fa="تحویل" data-en="Delivery">تحویل</h4><p data-fa="پروژه را تست و نهایی کرده و تحویل می‌دهم." data-en="I test, finalize, and hand the project over.">پروژه را تست و نهایی کرده و تحویل می‌دهم.</p></div>
+      <div class="step"><div class="step-num">01</div><h4 data-fa="تماس" data-en="Contact">تماس</h4><p data-fa="با هم صحبت می‌کنیم و نیازتان را می‌گویید." data-en="We talk and you share what you need.">با هم صحبت می‌کنیم.</p></div>
+      <div class="step"><div class="step-num">02</div><h4 data-fa="بررسی نیاز" data-en="Discovery">بررسی نیاز</h4><p data-fa="نیاز شما را بررسی و بهترین راهکار را پیشنهاد می‌دهم." data-en="I review your needs and suggest the best approach.">بررسی و راهکار.</p></div>
+      <div class="step"><div class="step-num">03</div><h4 data-fa="طراحی UI" data-en="UI Design">طراحی UI</h4><p data-fa="رابط کاربری مدرن و کاربرپسند طراحی می‌کنم." data-en="I design a modern, user-friendly interface.">طراحی رابط کاربری.</p></div>
+      <div class="step"><div class="step-num">04</div><h4 data-fa="برنامه‌نویسی" data-en="Development">برنامه‌نویسی</h4><p data-fa="سایت شما را با جدیدترین تکنولوژی‌ها می‌سازم." data-en="I build your site with the latest technologies.">ساخت با تکنولوژی روز.</p></div>
+      <div class="step"><div class="step-num">05</div><h4 data-fa="تحویل" data-en="Delivery">تحویل</h4><p data-fa="پروژه را تست و نهایی کرده و تحویل می‌دهم." data-en="I test, finalize, and hand the project over.">تست و تحویل.</p></div>
     </div>
     <div class="stats">
       <div class="stat-card"><div class="stat-num" data-target="50">0</div><div class="stat-label" data-fa="پروژه انجام‌شده" data-en="Projects done">پروژه انجام‌شده</div></div>
@@ -384,9 +402,12 @@
 
 <section class="contact reveal" id="contact">
   <div class="wrap">
-    <div class="sec-eyebrow" data-fa="بیایید همکاری کنیم" data-en="let&#39;s work together">بیایید همکاری کنیم</div>
+    <div class="sec-eyebrow" data-fa="بیایید همکاری کنیم" data-en="let's work together">بیایید همکاری کنیم</div>
     <h2 class="sec-title" data-fa="پروژه بعدی، همین حالا شروع کنیم؟" data-en="Ready to start your next project?">پروژه بعدی، همین حالا شروع کنیم؟</h2>
-    <p class="sec-desc" data-fa="از هر کدوم از راه‌های زیر می‌تونید باهام در ارتباط باشید." data-en="Reach me through any of the channels below.">از هر کدوم از راه‌های زیر می‌تونید باهام در ارتباط باشید.</p>
+    <p class="sec-desc" data-fa="از هر کدوم از راه‌های زیر می‌تونید باهام در ارتباط باشید."
+       data-en="Reach me through any of the channels below.">
+      از هر کدوم از راه‌های زیر می‌تونید باهام در ارتباط باشید.
+    </p>
     <div class="contact-links">
       <a href="https://t.me/HZ_HAMID" target="_blank" class="contact-link">
         <div class="ic">✈️</div>
@@ -409,7 +430,7 @@
 </section>
 
 <footer>
-  <span data-fa="HZ developer" data-en="HZ developer">HZ developer</span>
+  <span data-fa="طراحی و توسعه توسط حمیدرضا لطفی 🔥" data-en="Designed & developed by Hamidreza Lotfi 🔥">طراحی و توسعه توسط حمیدرضا لطفی 🔥</span>
 </footer>
 
 <script>
@@ -534,6 +555,5 @@
   setLang('fa');
   updateProgress();
 </script>
-
-
-</body></html>
+</body>
+</html>
