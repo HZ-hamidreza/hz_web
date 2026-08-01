@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>کافه راندوو | منو</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-900:#16301F;
+    --green-800:#1F4029;
+    --green-700:#2B5A38;
+    --green-500:#598A5B;
+    --gold:#B8935A;
+    --gold-light:#D8BD8B;
+    --cream:#F4EEDD;
+    --cream-2:#EDE4C9;
+    --card:#FBF7EC;
+    --ink:#221F19;
+    --ink-soft:#5B5445;
+    --line:#c9bd9a;
+    --shadow: 0 10px 30px rgba(22,48,31,.12);
+    --radius: 14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(ellipse at top left, rgba(89,138,91,.08), transparent 55%),
+      radial-gradient(ellipse at bottom right, rgba(184,147,90,.10), transparent 55%),
+      var(--cream);
+    color:var(--ink);
+    font-family:'Vazirmatn', sans-serif;
+    min-height:100vh;
+  }
+  .display{font-family:'Lalezar', 'Vazirmatn', sans-serif;}
+
+  /* ===== Top bar ===== */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 22px;
+    background:var(--green-900);
+    color:var(--cream);
+    position:sticky; top:0; z-index:50;
+    box-shadow:0 4px 18px rgba(0,0,0,.18);
+  }
+  .brand-mini{display:flex; align-items:center; gap:10px; font-size:15px; letter-spacing:.5px;}
+  .brand-mini .seed{width:22px;height:22px;flex:none;}
+  .admin-btn{
+    background:transparent; border:1.5px solid var(--gold-light); color:var(--gold-light);
+    padding:7px 16px; border-radius:999px; font-family:'Vazirmatn'; font-size:13px; cursor:pointer;
+    transition:.2s;
+  }
+  .admin-btn:hover{background:var(--gold-light); color:var(--green-900);}
+
+  /* ===== Hero ===== */
+  .hero{
+    position:relative;
+    padding:64px 20px 40px;
+    text-align:center;
+    overflow:hidden;
+  }
+  .hero::before, .hero::after{
+    content:"";
+    position:absolute; top:0; bottom:0; width:1px;
+    background:repeating-linear-gradient(to bottom, var(--gold) 0 6px, transparent 6px 14px);
+    opacity:.5;
+  }
+  .badge{
+    width:96px;height:96px;margin:0 auto 18px;
+    border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, var(--green-500), var(--green-800) 70%);
+    border:3px solid var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--cream);
+    font-size:34px;
+    box-shadow: var(--shadow), inset 0 0 0 4px rgba(244,238,221,.15);
+  }
+  .hero h1{
+    font-size:clamp(38px,7vw,64px);
+    margin:6px 0 4px;
+    color:var(--green-900);
+    letter-spacing:1px;
+  }
+  .hero .fr{
+    color:var(--gold);
+    font-size:15px;
+    letter-spacing:6px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .hero p.tag{
+    max-width:560px; margin:10px auto 0;
+    color:var(--ink-soft);
+    font-size:16px; line-height:2;
+  }
+  .bean-divider{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    margin:26px auto 0; max-width:420px;
+  }
+  .bean-divider .rule{flex:1; height:1px; background:linear-gradient(to left, transparent, var(--gold), transparent);}
+  .bean-divider svg{width:20px;height:20px;fill:var(--gold);}
+
+  /* ===== Category nav ===== */
+  .cat-nav{
+    display:flex; gap:10px; flex-wrap:wrap; justify-content:center;
+    padding:26px 16px 6px;
+    position:sticky; top:56px; z-index:40;
+    background:linear-gradient(var(--cream) 70%, transparent);
+  }
+  .cat-chip{
+    border:1.5px solid var(--green-700);
+    color:var(--green-800);
+    background:var(--card);
+    padding:9px 20px;
+    border-radius:999px;
+    font-family:'Vazirmatn'; font-size:14px; font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+  }
+  .cat-chip.active, .cat-chip:hover{
+    background:var(--green-800); color:var(--cream); border-color:var(--green-800);
+  }
+
+  /* ===== Menu sections ===== */
+  main{max-width:960px; margin:0 auto; padding:20px 20px 90px;}
+  .cat-section{margin-top:52px;}
+  .cat-title-row{
+    display:flex; align-items:center; gap:14px; margin-bottom:22px;
+  }
+  .cat-title-row h2{
+    font-size:26px; color:var(--green-900); margin:0; white-space:nowrap;
+  }
+  .cat-title-row .rule{flex:1; height:1px; background:repeating-linear-gradient(to left, var(--gold) 0 4px, transparent 4px 9px);}
+
+  .item-grid{display:flex; flex-direction:column; gap:4px;}
+  .item{
+    display:flex; align-items:baseline; gap:8px;
+    padding:14px 6px;
+    border-bottom:1px dashed var(--line);
+    position:relative;
+  }
+  .item:hover{background:rgba(184,147,90,.06); border-radius:8px;}
+  .item .name-wrap{display:flex; flex-direction:column;}
+  .item .name{font-size:17px; font-weight:700; color:var(--ink);}
+  .item .desc{font-size:13px; color:var(--ink-soft); margin-top:3px; line-height:1.7;}
+  .leader{
+    flex:1;
+    border-bottom:2px dotted var(--gold);
+    transform:translateY(-4px);
+    min-width:20px;
+  }
+  .item .price{
+    font-family:'Lalezar';
+    font-size:19px;
+    color:var(--green-800);
+    white-space:nowrap;
+  }
+  .item .price::after{content:" ت";font-size:12px; font-family:'Vazirmatn'; color:var(--ink-soft);}
+  .empty-cat{color:var(--ink-soft); font-size:14px; padding:10px 4px;}
+
+  /* item admin controls */
+  .item .item-admin{display:none; gap:6px; margin-inline-start:8px;}
+  body.admin-mode .item .item-admin{display:flex;}
+  .mini-btn{
+    border:none; border-radius:6px; padding:5px 9px; font-size:12px; cursor:pointer; font-family:'Vazirmatn'; font-weight:600;
+  }
+  .mini-btn.edit{background:var(--gold-light); color:var(--green-900);}
+  .mini-btn.del{background:#B4453D; color:#fff;}
+
+  body.admin-mode .add-item-row{display:flex;}
+  .add-item-row{
+    display:none; margin-top:14px; padding:12px; background:var(--card); border:1px dashed var(--gold); border-radius:10px;
+    gap:8px; flex-wrap:wrap;
+  }
+  .add-item-row input{flex:1; min-width:120px;}
+
+  footer{
+    text-align:center; padding:30px 20px 50px; color:var(--ink-soft); font-size:13px;
+  }
+  footer .fr{color:var(--gold); letter-spacing:3px; font-size:12px; display:block; margin-bottom:6px;}
+
+  /* ===== Modal / Admin panel ===== */
+  .overlay{
+    position:fixed; inset:0; background:rgba(22,48,31,.55);
+    display:none; align-items:center; justify-content:center; z-index:100; padding:16px;
+    backdrop-filter: blur(2px);
+  }
+  .overlay.show{display:flex;}
+  .modal{
+    background:var(--card); border-radius:16px; max-width:460px; width:100%;
+    padding:28px 26px; box-shadow:var(--shadow); border:1px solid var(--gold-light);
+    max-height:90vh; overflow:auto;
+  }
+  .modal h3{margin-top:0; color:var(--green-900); font-size:20px;}
+  .modal label{display:block; font-size:13px; color:var(--ink-soft); margin:12px 0 5px;}
+  .modal input, .modal select, .modal textarea{
+    width:100%; padding:10px 12px; border-radius:8px; border:1.5px solid var(--line);
+    font-family:'Vazirmatn'; font-size:14px; background:#fff; color:var(--ink);
+  }
+  .modal textarea{resize:vertical; min-height:60px;}
+  .modal .row2{display:flex; gap:10px;}
+  .modal .row2 > div{flex:1;}
+  .btn{
+    padding:10px 18px; border-radius:999px; border:none; cursor:pointer;
+    font-family:'Vazirmatn'; font-weight:700; font-size:14px;
+  }
+  .btn.primary{background:var(--green-800); color:var(--cream);}
+  .btn.primary:hover{background:var(--green-900);}
+  .btn.ghost{background:transparent; border:1.5px solid var(--line); color:var(--ink-soft);}
+  .btn.danger{background:#B4453D; color:#fff;}
+  .modal-actions{display:flex; gap:10px; margin-top:20px; justify-content:flex-end; flex-wrap:wrap;}
+  .err-msg{color:#B4453D; font-size:13px; margin-top:8px; display:none;}
+
+  .admin-toolbar{
+    display:none; position:fixed; bottom:18px; left:50%; transform:translateX(-50%);
+    background:var(--green-900); color:var(--cream); padding:10px 16px; border-radius:999px;
+    z-index:60; gap:10px; align-items:center; box-shadow:var(--shadow); font-size:13px;
+  }
+  body.admin-mode .admin-toolbar{display:flex;}
+  .admin-toolbar button{background:var(--gold); color:var(--green-900); border:none; border-radius:999px; padding:7px 14px; font-family:'Vazirmatn'; font-weight:700; font-size:12px; cursor:pointer;}
+  .admin-toolbar button.exit{background:transparent; color:var(--cream); border:1px solid var(--cream);}
+
+  @media(max-width:520px){
+    .hero{padding:48px 14px 30px;}
+    .item .price{font-size:17px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand-mini">
+    <svg class="seed" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="11" stroke="#D8BD8B" stroke-width="1.5"/><path d="M12 6c-2 3-2 5 0 8 2-3 2-5 0-8z" fill="#D8BD8B"/></svg>
+    کافه راندوو
+  </div>
+  <button class="admin-btn" id="openAdminLogin">ورود ادمین</button>
+</div>
+
+<section class="hero">
+  <div class="badge">☕</div>
+  <div class="fr">CAFÉ · ESTABLISHED CORNER</div>
+  <h1 class="display">راندوو</h1>
+  <p class="tag">گوشه‌ای آرام برای قهوه‌ی خوب، گفتگوهای طولانی و لحظه‌های کوتاه. منوی ما را ببینید و انتخاب کنید.</p>
+  <div class="bean-divider">
+    <span class="rule"></span>
+    <svg viewBox="0 0 24 24"><path d="M12 2C7 2 3 6 3 11c0 5.5 4 11 9 11s9-5.5 9-11c0-5-4-9-9-9zm0 2c1.5 3 1.5 6 0 9-1.5-3-1.5-6 0-9zM5 12c1.5-3 4-4.5 7-4.5S17.5 9 19 12c-1.5 3-4 4.5-7 4.5S6.5 15 5 12z"/></svg>
+    <span class="rule"></span>
+  </div>
+</section>
+
+<nav class="cat-nav" id="catNav"></nav>
+
+<main id="menuRoot"></main>
+
+<div class="add-item-row" id="addCategoryRow" style="max-width:960px;margin:0 auto 20px;">
+  <input type="text" id="newCatName" placeholder="نام دسته‌ی جدید (مثلاً: نوشیدنی گرم)">
+  <button class="btn primary" id="addCatBtn">افزودن دسته</button>
+</div>
+
+<footer>
+  <span class="fr">MERCI · شکرا · THANK YOU</span>
+  کافه راندوو — با عشق سرو می‌شود
+</footer>
+
+<div class="admin-toolbar" id="adminToolbar">
+  <span>حالت ادمین فعال است</span>
+  <button id="exportBtn">دریافت پشتیبان</button>
+  <button id="importBtn">بازیابی پشتیبان</button>
+  <button class="exit" id="exitAdminBtn">خروج</button>
+</div>
+
+<!-- Login modal -->
+<div class="overlay" id="loginOverlay">
+  <div class="modal">
+    <h3>ورود پنل مدیریت</h3>
+    <label>رمز عبور</label>
+    <input type="password" id="loginPass" placeholder="رمز عبور را وارد کنید">
+    <div class="err-msg" id="loginErr">رمز عبور اشتباه است.</div>
+    <div class="modal-actions">
+      <button class="btn ghost" id="cancelLogin">انصراف</button>
+      <button class="btn primary" id="submitLogin">ورود</button>
+    </div>
+  </div>
+</div>
+
+<!-- Item edit modal -->
+<div class="overlay" id="itemOverlay">
+  <div class="modal">
+    <h3 id="itemModalTitle">افزودن آیتم</h3>
+    <input type="hidden" id="editItemId">
+    <input type="hidden" id="editItemCat">
+    <label>نام آیتم</label>
+    <input type="text" id="itemName" placeholder="مثلاً: اسپرسو دوبل">
+    <label>توضیح کوتاه (اختیاری)</label>
+    <textarea id="itemDesc" placeholder="مثلاً: دان عربیکا، تلخ و غلیظ"></textarea>
+    <label>قیمت (تومان)</label>
+    <input type="number" id="itemPrice" placeholder="مثلاً: 85000">
+    <div class="modal-actions">
+      <button class="btn ghost" id="cancelItem">انصراف</button>
+      <button class="btn primary" id="saveItem">ذخیره</button>
+    </div>
+  </div>
+</div>
+
+<!-- Settings: change password -->
+<input type="file" id="importFile" accept="application/json" style="display:none;">
+
+<script>
+(function(){
+  "use strict";
+
+  var STORAGE_KEY = "rendezvous_menu_v1";
+  var PASS_KEY = "rendezvous_admin_pass_v1";
+  var DEFAULT_PASS = "admin123";
+
+  var defaultData = [
+    { id:"c1", name:"قهوه‌های گرم", items:[
+      {id:"i1", name:"اسپرسو", desc:"دان تازه آسیاب، عصاره‌ی غلیظ", price:65000},
+      {id:"i2", name:"کاپوچینو", desc:"اسپرسو، شیر بخار داده و فوم نرم", price:85000},
+      {id:"i3", name:"لاته", desc:"اسپرسو ملایم با شیر فراوان", price:90000}
+    ]},
+    { id:"c2", name:"نوشیدنی‌های سرد", items:[
+      {id:"i4", name:"آیس آمریکانو", desc:"اسپرسو روی یخ، تازه و تلخ", price:78000},
+      {id:"i5", name:"آیس لاته وانیل", desc:"طعم ملایم وانیل با شیر سرد", price:95000}
+    ]},
+    { id:"c3", name:"دمنوش‌ها", items:[
+      {id:"i6", name:"دمنوش بابونه", desc:"آرامش‌بخش برای پایان روز", price:60000},
+      {id:"i7", name:"چای ماسالا", desc:"ادویه‌جات گرم هندی", price:65000}
+    ]},
+    { id:"c4", name:"دسرها", items:[
+      {id:"i8", name:"چیزکیک نیویورکی", desc:"با سس توت قرمز", price:120000},
+      {id:"i9", name:"براونی گردویی", desc:"سرو گرم با یک اسکوپ بستنی", price:110000}
+    ]}
+  ];
+
+  function loadData(){
+    try{
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if(raw) return JSON.parse(raw);
+    }catch(e){}
+    return JSON.parse(JSON.stringify(defaultData));
+  }
+  function saveData(data){
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  }
+  function getPass(){
+    return localStorage.getItem(PASS_KEY) || DEFAULT_PASS;
+  }
+
+  var data = loadData();
+  var isAdmin = false;
+  var activeCat = null;
+
+  function uid(prefix){
+    return prefix + Date.now().toString(36) + Math.random().toString(36).slice(2,6);
+  }
+
+  function fmtPrice(n){
+    return Number(n||0).toLocaleString('fa-IR');
+  }
+
+  function render(){
+    renderNav();
+    renderMenu();
+  }
+
+  function renderNav(){
+    var nav = document.getElementById('catNav');
+    nav.innerHTML = "";
+    data.forEach(function(cat){
+      var chip = document.createElement('button');
+      chip.className = "cat-chip" + (activeCat===cat.id ? " active":"");
+      chip.textContent = cat.name;
+      chip.onclick = function(){
+        document.getElementById('sec-'+cat.id).scrollIntoView({behavior:'smooth', block:'start'});
+      };
+      nav.appendChild(chip);
+    });
+  }
+
+  function renderMenu(){
+    var root = document.getElementById('menuRoot');
+    root.innerHTML = "";
+    data.forEach(function(cat){
+      var sec = document.createElement('section');
+      sec.className = "cat-section";
+      sec.id = "sec-"+cat.id;
+
+      var titleRow = document.createElement('div');
+      titleRow.className = "cat-title-row";
+      var h2 = document.createElement('h2');
+      h2.className = "display";
+      h2.textContent = cat.name;
+      var rule = document.createElement('div');
+      rule.className = "rule";
+      titleRow.appendChild(h2);
+      titleRow.appendChild(rule);
+
+      if(isAdmin){
+        var delCatBtn = document.createElement('button');
+        delCatBtn.className = "mini-btn del";
+        delCatBtn.textContent = "حذف دسته";
+        delCatBtn.onclick = function(){
+          if(confirm('دسته "'+cat.name+'" و همه‌ی آیتم‌های آن حذف شود؟')){
+            data = data.filter(function(c){ return c.id !== cat.id; });
+            saveData(data);
+            render();
+          }
+        };
+        titleRow.appendChild(delCatBtn);
+      }
+      sec.appendChild(titleRow);
+
+      var grid = document.createElement('div');
+      grid.className = "item-grid";
+
+      if(cat.items.length === 0){
+        var empty = document.createElement('div');
+        empty.className = "empty-cat";
+        empty.textContent = "فعلاً آیتمی در این دسته نیست.";
+        grid.appendChild(empty);
+      }
+
+      cat.items.forEach(function(item){
+        var row = document.createElement('div');
+        row.className = "item";
+
+        var nameWrap = document.createElement('div');
+        nameWrap.className = "name-wrap";
+        var nm = document.createElement('div');
+        nm.className = "name";
+        nm.textContent = item.name;
+        nameWrap.appendChild(nm);
+        if(item.desc){
+          var ds = document.createElement('div');
+          ds.className = "desc";
+          ds.textContent = item.desc;
+          nameWrap.appendChild(ds);
+        }
+
+        var leader = document.createElement('div');
+        leader.className = "leader";
+
+        var price = document.createElement('div');
+        price.className = "price";
+        price.textContent = fmtPrice(item.price);
+
+        row.appendChild(nameWrap);
+        row.appendChild(leader);
+        row.appendChild(price);
+
+        var adminWrap = document.createElement('div');
+        adminWrap.className = "item-admin";
+        var editBtn = document.createElement('button');
+        editBtn.className = "mini-btn edit";
+        editBtn.textContent = "ویرایش";
+        editBtn.onclick = function(){ openItemModal(cat.id, item); };
+        var delBtn = document.createElement('button');
+        delBtn.className = "mini-btn del";
+        delBtn.textContent = "حذف";
+        delBtn.onclick = function(){
+          if(confirm('آیتم "'+item.name+'" حذف شود؟')){
+            cat.items = cat.items.filter(function(it){ return it.id !== item.id; });
+            saveData(data);
+            render();
+          }
+        };
+        adminWrap.appendChild(editBtn);
+        adminWrap.appendChild(delBtn);
+        row.appendChild(adminWrap);
+
+        grid.appendChild(row);
+      });
+
+      sec.appendChild(grid);
+
+      if(isAdmin){
+        var addBtn = document.createElement('button');
+        addBtn.className = "mini-btn edit";
+        addBtn.style.marginTop = "14px";
+        addBtn.textContent = "+ افزودن آیتم به این دسته";
+        addBtn.onclick = function(){ openItemModal(cat.id, null); };
+        sec.appendChild(addBtn);
+      }
+
+      root.appendChild(sec);
+    });
+  }
+
+  /* ===== Item modal ===== */
+  var itemOverlay = document.getElementById('itemOverlay');
+  function openItemModal(catId, item){
+    document.getElementById('itemModalTitle').textContent = item ? "ویرایش آیتم" : "افزودن آیتم";
+    document.getElementById('editItemCat').value = catId;
+    document.getElementById('editItemId').value = item ? item.id : "";
+    document.getElementById('itemName').value = item ? item.name : "";
+    document.getElementById('itemDesc').value = item ? (item.desc||"") : "";
+    document.getElementById('itemPrice').value = item ? item.price : "";
+    itemOverlay.classList.add('show');
+  }
+  document.getElementById('cancelItem').onclick = function(){ itemOverlay.classList.remove('show'); };
+  document.getElementById('saveItem').onclick = function(){
+    var catId = document.getElementById('editItemCat').value;
+    var id = document.getElementById('editItemId').value;
+    var name = document.getElementById('itemName').value.trim();
+    var desc = document.getElementById('itemDesc').value.trim();
+    var price = parseInt(document.getElementById('itemPrice').value, 10) || 0;
+    if(!name){ alert('نام آیتم را وارد کنید.'); return; }
+    var cat = data.find(function(c){ return c.id === catId; });
+    if(!cat) return;
+    if(id){
+      var it = cat.items.find(function(x){ return x.id === id; });
+      if(it){ it.name=name; it.desc=desc; it.price=price; }
+    } else {
+      cat.items.push({ id: uid('i'), name:name, desc:desc, price:price });
+    }
+    saveData(data);
+    itemOverlay.classList.remove('show');
+    render();
+  };
+
+  /* ===== Category add ===== */
+  document.getElementById('addCatBtn').onclick = function(){
+    var input = document.getElementById('newCatName');
+    var name = input.value.trim();
+    if(!name) return;
+    data.push({ id: uid('c'), name:name, items:[] });
+    input.value = "";
+    saveData(data);
+    render();
+  };
+
+  /* ===== Login ===== */
+  var loginOverlay = document.getElementById('loginOverlay');
+  document.getElementById('openAdminLogin').onclick = function(){
+    document.getElementById('loginPass').value = "";
+    document.getElementById('loginErr').style.display = "none";
+    loginOverlay.classList.add('show');
+    setTimeout(function(){ document.getElementById('loginPass').focus(); }, 50);
+  };
+  document.getElementById('cancelLogin').onclick = function(){ loginOverlay.classList.remove('show'); };
+  function tryLogin(){
+    var val = document.getElementById('loginPass').value;
+    if(val === getPass()){
+      isAdmin = true;
+      document.body.classList.add('admin-mode');
+      loginOverlay.classList.remove('show');
+      render();
+    } else {
+      document.getElementById('loginErr').style.display = "block";
+    }
+  }
+  document.getElementById('submitLogin').onclick = tryLogin;
+  document.getElementById('loginPass').addEventListener('keydown', function(e){
+    if(e.key === 'Enter') tryLogin();
+  });
+
+  document.getElementById('exitAdminBtn').onclick = function(){
+    isAdmin = false;
+    document.body.classList.remove('admin-mode');
+    render();
+  };
+
+  /* ===== Backup export / import ===== */
+  document.getElementById('exportBtn').onclick = function(){
+    var blob = new Blob([JSON.stringify(data, null, 2)], {type:"application/json"});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = "rendezvous-menu-backup.json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
+  var importFile = document.getElementById('importFile');
+  document.getElementById('importBtn').onclick = function(){ importFile.click(); };
+  importFile.addEventListener('change', function(e){
+    var file = e.target.files[0];
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(ev){
+      try{
+        var parsed = JSON.parse(ev.target.result);
+        if(!Array.isArray(parsed)) throw new Error('bad format');
+        data = parsed;
+        saveData(data);
+        render();
+        alert('پشتیبان با موفقیت بازیابی شد.');
+      }catch(err){
+        alert('فایل پشتیبان معتبر نیست.');
+      }
+    };
+    reader.readAsText(file);
+    importFile.value = "";
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
